@@ -13,7 +13,7 @@ const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls)
 
 const CONE_MODES = [
   { id: '1', label: 'One loop', title: 'Only mixing that is present at one loop' },
-  { id: '12', label: 'One + two loops', title: 'Inner cone: present at one loop. Outer cone: first appears at two loops' },
+  { id: '12', label: 'Leading order', title: 'Every mixing at the loop order where it first appears. Inner cone: present at one loop (its two-loop part is in the entry). Outer cone: first appears at two loops' },
   { id: 'chain', label: 'One-loop chains', title: 'Two consecutive one-loop steps: what is reached at order (γ⁽¹⁾)²' },
 ];
 const LENS = [

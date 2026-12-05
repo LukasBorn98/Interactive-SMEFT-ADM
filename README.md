@@ -12,9 +12,9 @@ The data are the flavour-generic beta functions of Born, Fuentes-Martín and Tho
 
 ## Two views of the same matrix
 
-**Light cone.** One operator sits at the apex. Below it are the operators that generate it, above it the operators it runs into; the pulses on the lines travel from source to target. The inner, steep cone (gold) holds the mixing that is present at one loop, the outer, flat cone (blue, dashed) the mixing that first appears at two loops. Every operator class keeps its compass direction, whichever operator is at the apex. The mode *One-loop chains* adds a second floor with the operators reached by a second one-loop step; a violet ring marks those that are reached only through a chain.
+**Light cone.** One operator sits at the apex. Below it are the operators that generate it, above it the operators it runs into; the pulses on the lines travel from source to target. In the mode *Leading order*, every mixing is shown at the loop order where it first appears: the inner, steep cone (gold) holds the mixing that is present at one loop (its two-loop part is in the entry), the outer, flat cone (blue, dashed) the mixing that first appears at two loops. Every operator class keeps its compass direction, whichever operator is at the apex. The mode *One-loop chains* adds a second floor with the operators reached by a second one-loop step; a violet ring marks those that are reached only through a chain.
 
-**Matrix.** The full 59×59 matrix as a skyline: columns are sources, rows are targets, grouped by operator class. The layers show γ<sup>(1)</sup> + γ<sup>(2)</sup>, γ<sup>(1)</sup>, γ<sup>(2)</sup>, or the pattern of (γ<sup>(1)</sup>)<sup>2</sup>.
+**Matrix.** The full 59×59 matrix as a skyline: columns are sources, rows are targets, grouped by operator class. The layers show every entry at its leading order (as in the light cone), γ<sup>(1)</sup>, γ<sup>(2)</sup>, or the pattern of (γ<sup>(1)</sup>)<sup>2</sup>.
 
 | Matrix | One-loop chains |
 |---|---|

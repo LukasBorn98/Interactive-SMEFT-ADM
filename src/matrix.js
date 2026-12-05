@@ -12,7 +12,7 @@ const C1DIM = raw('#a58a55'), C2DIM = raw('#2f6fb0');
 const WARN = new THREE.Color(LOOP_COLORS.warn);
 
 export const LAYERS = [
-  { id: 'both', label: 'γ⁽¹⁾ + γ⁽²⁾', title: 'All entries: gold where the mixing is present at one loop, blue where it first appears at two loops' },
+  { id: 'both', label: 'leading order', title: 'Every entry at the loop order where it first appears: gold (one-loop size) where the mixing is present at one loop, blue (two-loop size) where it first appears at two loops' },
   { id: '1', label: 'γ⁽¹⁾', title: 'One-loop anomalous dimension matrix' },
   { id: '2', label: 'γ⁽²⁾', title: 'Two-loop anomalous dimension matrix' },
   { id: 'sq', label: '(γ⁽¹⁾)²', title: 'Two consecutive one-loop steps: violet = reached only through a chain; flat blue tiles = two-loop entries without a one-loop-squared counterpart' },

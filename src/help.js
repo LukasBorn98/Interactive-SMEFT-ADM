@@ -22,10 +22,10 @@ export function helpHTML(app) {
       <div class="cols">
         <div><h4>Light cone</h4>
           <p>One operator sits at the apex. <b>Below</b> it are the operators that generate it, <b>above</b> it the operators it runs into; the pulses on the lines travel upwards, from source to target.</p>
-          <p>The <span class="k1">inner, steep cone</span> holds the mixing that is present at one loop, the <span class="k2">outer, flat cone</span> the mixing that first appears at two loops. Every operator class keeps its compass direction, whichever operator is at the apex.</p>
+          <p>In the mode <i>Leading order</i>, every mixing is shown at the loop order where it first appears: the <span class="k1">inner, steep cone</span> holds the mixing that is present at one loop (its two-loop part is in the entry), the <span class="k2">outer, flat cone</span> the mixing that first appears at two loops. Every operator class keeps its compass direction, whichever operator is at the apex.</p>
           <p><i>One-loop chains</i> adds a second floor: the operators reached by a second one-loop step, i.e. the pattern of ${t('(\\gamma^{(1)})^2')}. A violet ring marks operators that are reached <em>only</em> through a chain.</p></div>
         <div><h4>Matrix</h4>
-          <p>The full ${m.N}×${m.N} anomalous dimension matrix as a skyline: columns are sources, rows are targets, grouped by operator class. Switch between ${t('\\gamma^{(1)}')}, ${t('\\gamma^{(2)}')} and the pattern of ${t('(\\gamma^{(1)})^2')} to see what two loops add.</p>
+          <p>The full ${m.N}×${m.N} anomalous dimension matrix as a skyline: columns are sources, rows are targets, grouped by operator class. The layer <i>leading order</i> shows every entry at the loop order where it first appears, like the light cone; switch to ${t('\\gamma^{(1)}')}, ${t('\\gamma^{(2)}')} or the pattern of ${t('(\\gamma^{(1)})^2')} to see what two loops add.</p>
           <p>In the ${t('(\\gamma^{(1)})^2')} layer, violet towers are reached only through a chain of two one-loop steps, and flat blue tiles are two-loop entries that have <em>no</em> one-loop-squared counterpart.</p></div>
       </div>
       <table class="keys">
@@ -55,7 +55,7 @@ export function helpHTML(app) {
       </ul>
 
       <h3 id="help-unv">Two-loop entries that are not cross-checked</h3>
-      <p>The calculation uses an anticommuting ${t('\\gamma_5')}. ${t('\\gamma_5')}-odd traces then depend on the reading point, which the paper fixes by a prescription (Sec. 3.2). The prescription was verified for most diagram classes, but not for those of Table 3. They only affect two-loop entries; these are marked with ${t('\\triangle')} and an amber cap. The paper names classes of operators, not individual terms, so a marked entry <em>may</em> contain an ambiguous contribution.</p>
+      <p>The calculation uses an anticommuting ${t('\\gamma_5')}. ${t('\\gamma_5')}-odd traces then depend on the reading point, which the paper fixes by a prescription (Sec. 3.2). The prescription was verified for most diagram classes, but not for those of Table 3. They only affect two-loop entries; these are marked with ${t('\\triangle')} and an orange-red cap. The paper names classes of operators, not individual terms, so a marked entry <em>may</em> contain an ambiguous contribution.</p>
       <table class="ref"><tr><th>class</th><th>diagrams</th><th></th></tr>${rules}</table>
 
       <h3>About this file</h3>
