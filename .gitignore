@@ -3,3 +3,6 @@ Claude instructions/
 .vscode/
 Input files/ADM/
 Input files/betas/
+node_modules/
+__pycache__/
+tests/export.m
